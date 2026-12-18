@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <title>Infinite CodesWorks — Digital Agency & Software Studio</title>
+    <meta
+      name="description"
+      content="Infinite CodesWorks builds high-performance websites, custom software, e-commerce platforms, and UI/UX experiences. Infinite ideas. Limitless possibilities."
+    />
+    <meta
+      name="keywords"
+      content="Infinite CodesWorks, web development, frontend development, backend development, UI/UX design, e-commerce development, custom software, digital agency"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Infinite CodesWorks" />
+    <meta property="og:title" content="Infinite CodesWorks — Digital Agency & Software Studio" />
+    <meta
+      property="og:description"
+      content="Transforming creative ideas into powerful digital experiences through innovative web development, modern design, and intelligent technology."
+    />
+    <meta property="og:image" content="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Infinite CodesWorks — Digital Agency & Software Studio" />
+    <meta
+      name="twitter:description"
+      content="Transforming creative ideas into powerful digital experiences through innovative web development, modern design, and intelligent technology."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Infinite CodesWorks",
+        "slogan": "Infinite Ideas. Limitless Possibilities.",
+        "email": "hello.infinitecodesworks@gmail.com",
+        "telephone": "+91 63528 65904",
+        "logo": "/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png",
+        "description": "Digital agency and software development studio specializing in websites, UI/UX design, e-commerce, and custom software."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Branded Preloader -->
+    <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading Infinite CodesWorks">
+      <div class="preloader-inner">
+        <div class="preloader-logo-frame">
+          <img
+            src="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png"
+            alt="Infinite CodesWorks Official Logo"
+            class="brand-logo-img"
+            width="2000"
+            height="2000"
+            decoding="sync"
+          />
+        </div>
+        <svg
+          class="preloader-infinity-line"
+          viewBox="0 0 220 44"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            class="infinity-stroke-base"
+            d="M110 22C94 4 64 4 46 22C28 40 58 40 74 22L110 22L146 22C162 4 192 4 174 22C156 40 126 40 110 22Z"
+          />
+          <path
+            class="infinity-stroke-draw"
+            d="M110 22C94 4 64 4 46 22C28 40 58 40 74 22L110 22L146 22C162 4 192 4 174 22C156 40 126 40 110 22Z"
+          />
+        </svg>
+        <p class="preloader-tagline">Infinite Ideas. Limitless Possibilities.</p>
+      </div>
+      <button type="button" class="preloader-skip" id="preloaderSkip" aria-label="Skip intro animation">
+        Skip intro
+      </button>
+    </div>
+
+    <!-- Header / Sticky Navigation -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <!-- Zone 1: Official Brand Logo -->
+        <a href="#home" class="brand-link" aria-label="Infinite CodesWorks Home">
+          <span class="logo-crop logo-crop--nav">
+            <img
+              src="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png"
+              alt="Infinite CodesWorks"
+              class="brand-logo-img"
+              width="2000"
+              height="2000"
+            />
+          </span>
+        </a>
+
+        <!-- Zone 2: Navigation Links -->
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#home" class="nav-link is-active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#portfolio" class="nav-link">Portfolio</a>
+          <a href="#process" class="nav-link">Process</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Work Together</a>
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-backdrop" id="mobileBackdrop"></div>
+      <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
+        <div class="mobile-drawer-top">
+          <a href="#home" class="brand-link mobile-drawer-logo" aria-label="Infinite CodesWorks Home">
+            <span class="logo-crop logo-crop--nav">
+              <img
+                src="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png"
+                alt="Infinite CodesWorks"
+                class="brand-logo-img"
+                width="2000"
+                height="2000"
+              />
+            </span>
+          </a>
+          <button type="button" class="mobile-close" id="mobileClose" aria-label="Close navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="mobile-nav-links">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+          <a href="#process" class="mobile-nav-link">Process</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+        <div class="mobile-drawer-footer">
+          <a href="#contact" class="btn btn-primary btn-full">Let's Work Together</a>
+          <div class="mobile-contact-meta">
+            <a href="tel:+916352865904">+91 63528 65904</a>
+            <a href="mailto:hello.infinitecodesworks@gmail.com">hello.infinitecodesworks@gmail.com</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <main id="main-content">
+      <!-- 1. HERO SECTION -->
+      <section class="hero-section" id="home">
+        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-accent-orb hero-accent-orb--blue" data-parallax="0.14" aria-hidden="true"></div>
+        <div class="hero-accent-orb hero-accent-orb--purple" data-parallax="-0.1" aria-hidden="true"></div>
+        <div class="hero-grid-lines" aria-hidden="true"></div>
+
+        <div class="container hero-container">
+          <div class="hero-content">
+            <p class="eyebrow hero-enter" style="--delay: 0.05s">
+              Digital Agency <span aria-hidden="true">·</span> Software Studio <span aria-hidden="true">·</span> UI/UX Craft
+            </p>
+            <h1 class="hero-title hero-enter" style="--delay: 0.14s">
+              <span class="line-mask"><span class="line-inner">We build digital</span></span>
+              <span class="line-mask"><span class="line-inner">experiences that</span></span>
+              <span class="line-mask"><span class="line-inner">inspire <span class="accent-gradient-text">infinite</span></span></span>
+              <span class="line-mask"><span class="line-inner">possibilities.</span></span>
+            </h1>
+            <p class="hero-subtitle hero-enter" style="--delay: 0.28s">
+              Transforming creative ideas into powerful digital experiences through innovative web development, modern design, and intelligent technology.
+            </p>
+            <div class="hero-actions hero-enter" style="--delay: 0.38s">
+              <a href="#portfolio" class="btn btn-primary btn-lg">
+                <span>Explore Our Work</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary btn-lg">Start a Project</a>
+            </div>
+          </div>
+
+          <div class="hero-visual hero-enter" style="--delay: 0.24s" data-parallax="0.06">
+            <div class="hero-monolith">
+              <div class="hero-monolith-frame">
+                <div class="orbit-ring orbit-ring--outer" aria-hidden="true"></div>
+                <div class="orbit-ring orbit-ring--inner" aria-hidden="true"></div>
+                <div class="floating-geo floating-geo--square" aria-hidden="true"></div>
+                <div class="floating-geo floating-geo--diamond" aria-hidden="true"></div>
+                <div class="hero-logo-stage">
+                  <span class="logo-crop logo-crop--hero">
+                    <img
+                      src="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png"
+                      alt="Infinite CodesWorks Brand Emblem"
+                      class="brand-logo-img"
+                      width="2000"
+                      height="2000"
+                    />
+                  </span>
+                </div>
+                <div class="hero-monolith-caption">
+                  <span>Brand Engineering</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Web Systems</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Custom Software</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+          <span class="scroll-indicator-text">Scroll to explore</span>
+          <span class="scroll-indicator-line" aria-hidden="true">
+            <span class="scroll-indicator-thumb"></span>
+          </span>
+        </a>
+      </section>
+
+      <!-- 2. ABOUT US SECTION -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media reveal reveal-left">
+              <div class="about-studio-panel">
+                <div class="about-panel-header">
+                  <span>Studio Identity</span>
+                  <span>Infinite CodesWorks</span>
+                </div>
+                <div class="about-logo-showcase">
+                  <span class="logo-crop logo-crop--about">
+                    <img
+                      src="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png"
+                      alt="Infinite CodesWorks Logo"
+                      class="brand-logo-img"
+                      width="2000"
+                      height="2000"
+                      loading="lazy"
+                    />
+                  </span>
+                </div>
+                <div class="about-architecture-lines" aria-hidden="true">
+                  <svg viewBox="0 0 420 120" fill="none" class="about-wave-svg">
+                    <path d="M0 60 C70 10, 140 110, 210 60 C280 10, 350 110, 420 60" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" />
+                    <path d="M0 60 C70 110, 140 10, 210 60 C280 110, 350 10, 420 60" stroke="url(#aboutGrad)" stroke-width="1.5" />
+                    <defs>
+                      <linearGradient id="aboutGrad" x1="0" y1="60" x2="420" y2="60" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#386BFF" />
+                        <stop offset="100%" stop-color="#8257FF" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+                <div class="about-panel-footer">
+                  <p>Design clarity paired with resilient full-stack engineering.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-content">
+              <p class="section-eyebrow reveal reveal-up">About Us</p>
+              <h2 class="section-title reveal reveal-up">
+                Beyond code.<br />Beyond limits.
+              </h2>
+              <p class="about-lead reveal reveal-up">
+                Infinite CodesWorks is a modern digital technology brand dedicated to crafting websites, interfaces, and software platforms that look timeless and perform effortlessly at every screen size.
+              </p>
+              <p class="about-body reveal reveal-up">
+                We combine thoughtful visual hierarchy, crisp engineering standards, and business-first thinking so startups, founders, and growing teams can ship digital products that build trust on the very first visit.
+              </p>
+
+              <div class="mission-vision-grid">
+                <article class="mv-block reveal reveal-up" style="--stagger: 0">
+                  <h3 class="mv-title">Our Mission</h3>
+                  <p class="mv-text">
+                    Deliver clean, scalable, and visually distinctive digital products that solve real user problems and drive measurable business momentum.
+                  </p>
+                </article>
+                <article class="mv-block reveal reveal-up" style="--stagger: 1">
+                  <h3 class="mv-title">Our Vision</h3>
+                  <p class="mv-text">
+                    Shape a lasting technology studio recognized for minimalist craft, dependable code quality, and long-term creative partnerships worldwide.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-strip reveal reveal-up">
+            <div class="stat-item">
+              <div class="stat-value"><span class="counter" data-target="8">0</span><span>+</span></div>
+              <div class="stat-label">Core Digital Capabilities</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value"><span class="counter" data-target="100">0</span><span>%</span></div>
+              <div class="stat-label">Responsive Across Devices</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value"><span class="counter" data-target="5">0</span></div>
+              <div class="stat-label">Structured Delivery Phases</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value"><span class="counter" data-target="24">0</span><span>h</span></div>
+              <div class="stat-label">Typical Inquiry Response</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SERVICES SECTION -->
+      <section class="section services-section" id="services">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div>
+              <p class="section-eyebrow reveal reveal-up">Services</p>
+              <h2 class="section-title reveal reveal-up">
+                Our expertise.<br />Your next big idea.
+              </h2>
+            </div>
+            <p class="section-intro reveal reveal-up">
+              From crisp brand websites to custom backend architectures, every discipline works together under one roof for cohesive quality and faster delivery.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal reveal-up" style="--stagger: 0" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">01</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 9h18M8 4v5" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">Website Development</h3>
+              <p class="service-desc">
+                Fast, SEO-structured business and brand websites built with semantic markup, clean architecture, and effortless maintainability.
+              </p>
+              <a href="#contact" class="service-link" data-service="Website Development">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 1" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">02</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">Frontend Development</h3>
+              <p class="service-desc">
+                Pixel-accurate interfaces, fluid scroll interactions, and accessible components engineered for crisp 60fps performance across browsers.
+              </p>
+              <a href="#contact" class="service-link" data-service="Frontend Development">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 2" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">03</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="7" rx="2" />
+                    <rect x="2" y="14" width="20" height="7" rx="2" />
+                    <path d="M6 6.5h.01M6 17.5h.01" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">Backend Development</h3>
+              <p class="service-desc">
+                Reliable APIs, authentication flows, and database systems designed to keep your application secure, predictable, and ready to scale.
+              </p>
+              <a href="#contact" class="service-link" data-service="Backend Development">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 3" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">04</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20h9M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">UI/UX Design</h3>
+              <p class="service-desc">
+                User flows, wireframes, design systems, and high-fidelity prototypes centered on clarity, visual restraint, and intuitive journeys.
+              </p>
+              <a href="#contact" class="service-link" data-service="UI/UX Design">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 4" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">05</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="20" r="1" />
+                    <circle cx="19" cy="20" r="1" />
+                    <path d="M2 3h3l2.4 12.2a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 7H6" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">E-commerce Development</h3>
+              <p class="service-desc">
+                High-converting online storefronts with streamlined product discovery, clean checkout flows, and inventory-ready foundations.
+              </p>
+              <a href="#contact" class="service-link" data-service="E-commerce Development">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 5" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">06</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <path d="M9 9h6v6H9zM9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">Custom Software Development</h3>
+              <p class="service-desc">
+                Tailored internal tools, client portals, and web applications built specifically around your workflows and operational goals.
+              </p>
+              <a href="#contact" class="service-link" data-service="Custom Software Development">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 6" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">07</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="14" height="12" rx="2" />
+                    <rect x="14" y="9" width="8" height="11" rx="1.5" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">Responsive Web Design</h3>
+              <p class="service-desc">
+                Mobile-first fluid layouts and touch-friendly navigation ensuring consistent legibility and visual poise from phones to widescreens.
+              </p>
+              <a href="#contact" class="service-link" data-service="Responsive Web Design">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+
+            <article class="service-card reveal reveal-up" style="--stagger: 7" data-spotlight>
+              <div class="service-card-top">
+                <span class="service-index">08</span>
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                  </svg>
+                </span>
+              </div>
+              <h3 class="service-title">Website Maintenance & Optimization</h3>
+              <p class="service-desc">
+                Ongoing speed tuning, technical SEO updates, accessibility checks, and content enhancements to keep your site sharp year-round.
+              </p>
+              <a href="#contact" class="service-link" data-service="Website Maintenance & Optimization">
+                Discuss scope
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. WHY CHOOSE US (Dark Section) -->
+      <section class="section why-section" id="why-us">
+        <div class="container">
+          <div class="section-header section-header--split section-header--dark">
+            <div>
+              <p class="section-eyebrow section-eyebrow--dark reveal reveal-up">Our Principles</p>
+              <h2 class="section-title section-title--dark reveal reveal-up">
+                Why Infinite CodesWorks?
+              </h2>
+            </div>
+            <p class="section-intro section-intro--dark reveal reveal-up">
+              Great digital products balance originality with engineering discipline. These six principles guide every brief from kickoff through launch.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-card reveal reveal-up" style="--stagger: 0">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2Z" />
+                </svg>
+              </div>
+              <h3 class="why-title">Creative Thinking</h3>
+              <p class="why-desc">Distinctive visual direction tailored to your audience instead of recycled templates or generic agency layouts.</p>
+            </article>
+
+            <article class="why-card reveal reveal-up" style="--stagger: 1">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 2 9 5-9 5-9-5 9-5Z" />
+                  <path d="m3 12 9 5 9-5M3 17l9 5 9-5" />
+                </svg>
+              </div>
+              <h3 class="why-title">Modern Technology</h3>
+              <p class="why-desc">Clean standards-based architecture built for speed, security, long-term flexibility, and seamless integrations.</p>
+            </article>
+
+            <article class="why-card reveal reveal-up" style="--stagger: 2">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3 2.7 5.5L21 9.4l-4.5 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2L3 9.4l6.3-.9L12 3Z" />
+                </svg>
+              </div>
+              <h3 class="why-title">Premium Design</h3>
+              <p class="why-desc">Balanced spacing, disciplined typography, and crisp contrast that convey immediate credibility to every visitor.</p>
+            </article>
+
+            <article class="why-card reveal reveal-up" style="--stagger: 3">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="14" height="12" rx="2" />
+                  <path d="M18 9h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-4" />
+                </svg>
+              </div>
+              <h3 class="why-title">Responsive Experiences</h3>
+              <p class="why-desc">Fluid grids, comfortable touch targets, and sharp visual scaling across mobile phones, tablets, laptops, and large monitors.</p>
+            </article>
+
+            <article class="why-card reveal reveal-up" style="--stagger: 4">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2 3 14h8l-1 8 10-12h-8l1-8Z" />
+                </svg>
+              </div>
+              <h3 class="why-title">Performance Optimization</h3>
+              <p class="why-desc">Lightweight code, GPU-composited motion, lazy loading, and accessible interactions that keep every page responsive.</p>
+            </article>
+
+            <article class="why-card reveal reveal-up" style="--stagger: 5">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3 class="why-title">Reliable Solutions</h3>
+              <p class="why-desc">Clear milestones, honest communication, and thoroughly tested handoffs you can operate with confidence.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PORTFOLIO / OUR WORK -->
+      <section class="section portfolio-section" id="portfolio">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div>
+              <p class="section-eyebrow reveal reveal-up">Selected Work <span aria-hidden="true">·</span> Concept Examples</p>
+              <h2 class="section-title reveal reveal-up">
+                Designed to impress.<br />Built to perform.
+              </h2>
+            </div>
+            <p class="section-intro reveal reveal-up">
+              Illustrative sample projects showcasing our range across web engineering, interactive applications, and UI/UX design systems. Replace these entries easily in <code>js/portfolio.js</code>.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal reveal-up" role="tablist" aria-label="Filter portfolio projects">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="websites">Websites</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="applications">Applications</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="uiux">UI/UX Design</button>
+          </div>
+
+          <div class="portfolio-grid" id="portfolioGrid" aria-live="polite">
+            <!-- Populated cleanly via js/portfolio.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. DEVELOPMENT PROCESS -->
+      <section class="section process-section" id="process">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div>
+              <p class="section-eyebrow reveal reveal-up">How We Work</p>
+              <h2 class="section-title reveal reveal-up">
+                From imagination<br />to innovation.
+              </h2>
+            </div>
+            <p class="section-intro reveal reveal-up">
+              A focused five-step process removes guesswork, keeps feedback loops tight, and delivers work aligned with your timeline and goals.
+            </p>
+          </div>
+
+          <div class="timeline" id="processTimeline">
+            <div class="timeline-track" aria-hidden="true">
+              <div class="timeline-progress" id="timelineProgress"></div>
+            </div>
+
+            <article class="timeline-step reveal reveal-up" style="--stagger: 0">
+              <div class="timeline-node">01</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Discover</h3>
+                <p class="timeline-desc">Understand the idea, audience, goals, and technical requirements through focused discovery conversations.</p>
+              </div>
+            </article>
+
+            <article class="timeline-step reveal reveal-up" style="--stagger: 1">
+              <div class="timeline-node">02</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Strategize</h3>
+                <p class="timeline-desc">Plan the information architecture, feature scope, technology choices, and milestone roadmap for the best digital solution.</p>
+              </div>
+            </article>
+
+            <article class="timeline-step reveal reveal-up" style="--stagger: 2">
+              <div class="timeline-node">03</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Design</h3>
+                <p class="timeline-desc">Craft wireframes, interactive prototypes, visual language, and responsive layouts that elevate user experience.</p>
+              </div>
+            </article>
+
+            <article class="timeline-step reveal reveal-up" style="--stagger: 3">
+              <div class="timeline-node">04</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Develop</h3>
+                <p class="timeline-desc">Transform approved designs into clean, accessible, high-performance digital products with smooth animations.</p>
+              </div>
+            </article>
+
+            <article class="timeline-step reveal reveal-up" style="--stagger: 4">
+              <div class="timeline-node">05</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Launch</h3>
+                <p class="timeline-desc">Verify responsiveness, speed, and SEO, deploy smoothly, and continue optimizing after launch as your brand grows.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. TESTIMONIALS (Sample Slider) -->
+      <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div>
+              <p class="section-eyebrow reveal reveal-up">Client Feedback <span aria-hidden="true">·</span> Sample Entries</p>
+              <h2 class="section-title reveal reveal-up">
+                Trust built through<br />creativity.
+              </h2>
+            </div>
+            <div class="slider-controls reveal reveal-up">
+              <button type="button" class="slider-btn" id="prevTestimonial" aria-label="Previous testimonial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 12H5M11 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <button type="button" class="slider-btn" id="nextTestimonial" aria-label="Next testimonial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="testimonial-viewport reveal reveal-up" id="testimonialViewport" tabindex="0" aria-roledescription="carousel" aria-label="Sample client testimonials">
+            <div class="testimonial-track" id="testimonialTrack">
+              <article class="testimonial-card">
+                <div class="testimonial-meta">
+                  <div class="star-rating" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="sample-label">Sample testimonial</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “Working with Infinite CodesWorks turned our rough product concept into a crisp, fast website that explains our value immediately. Communication stayed transparent at every milestone.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-initials" aria-hidden="true">AR</span>
+                  <div>
+                    <div class="author-name">Aarav Mehta (Sample)</div>
+                    <div class="author-role">Founder, Sample SaaS Studio</div>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="testimonial-meta">
+                  <div class="star-rating" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="sample-label">Sample testimonial</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “Their eye for typography, spacing, and mobile usability completely reshaped our storefront. Every button, filter, and checkout step feels calm, fast, and intentional.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-initials" aria-hidden="true">NK</span>
+                  <div>
+                    <div class="author-name">Nisha Kapoor (Sample)</div>
+                    <div class="author-role">Brand Director, Sample Retail Co.</div>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="testimonial-meta">
+                  <div class="star-rating" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="sample-label">Sample testimonial</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “They built our custom web dashboard ahead of schedule with clean code our team could actually maintain. Subtle animations added real polish without slowing anything down.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-initials" aria-hidden="true">RP</span>
+                  <div>
+                    <div class="author-name">Rohan Patel (Sample)</div>
+                    <div class="author-role">Operations Lead, Sample Logistics Platform</div>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="testimonial-meta">
+                  <div class="star-rating" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="sample-label">Sample testimonial</span>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “From discovery sketches to the final launch checklist, every detail was handled thoughtfully. Replace these sample reviews with real client feedback as projects launch.”
+                </blockquote>
+                <footer class="testimonial-author">
+                  <span class="author-initials" aria-hidden="true">MS</span>
+                  <div>
+                    <div class="author-name">Maya Sharma (Sample)</div>
+                    <div class="author-role">Product Manager, Sample Digital Brand</div>
+                  </div>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <div class="slider-dots" id="testimonialDots" role="tablist" aria-label="Select testimonial slide"></div>
+          <p class="sample-disclaimer">
+            Placeholder sample feedback shown for layout demonstration until verified client reviews are added.
+          </p>
+        </div>
+      </section>
+
+      <!-- 8. CONTACT SECTION -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p class="section-eyebrow reveal reveal-up">Contact</p>
+              <h2 class="section-title reveal reveal-up">
+                Let's create something<br />infinite.
+              </h2>
+              <p class="contact-subtitle reveal reveal-up">
+                Have an idea? Let's turn it into something extraordinary.
+              </p>
+
+              <div class="contact-details reveal reveal-up">
+                <a href="mailto:hello.infinitecodesworks@gmail.com" class="contact-detail-row">
+                  <span class="contact-detail-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 6-10 7L2 6" />
+                    </svg>
+                  </span>
+                  <span>
+                    <span class="contact-detail-label">Email</span>
+                    <span class="contact-detail-value">hello.infinitecodesworks@gmail.com</span>
+                  </span>
+                </a>
+
+                <a href="tel:+916352865904" class="contact-detail-row">
+                  <span class="contact-detail-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z" />
+                    </svg>
+                  </span>
+                  <span>
+                    <span class="contact-detail-label">Mobile / Call</span>
+                    <span class="contact-detail-value tabular-nums">+91 63528 65904</span>
+                  </span>
+                </a>
+
+                <div class="contact-detail-row">
+                  <span class="contact-detail-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" />
+                    </svg>
+                  </span>
+                  <span>
+                    <span class="contact-detail-label">Availability</span>
+                    <span class="contact-detail-value">Mon – Sat <span aria-hidden="true">·</span> Remote &amp; Worldwide</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class="social-row reveal reveal-up">
+                <a href="mailto:hello.infinitecodesworks@gmail.com" class="social-link" aria-label="Email Infinite CodesWorks">Email</a>
+                <a href="tel:+916352865904" class="social-link" aria-label="Call Infinite CodesWorks">Phone</a>
+                <a href="#portfolio" class="social-link" aria-label="View Portfolio">Work</a>
+                <a href="#services" class="social-link" aria-label="View Services">Services</a>
+              </div>
+            </div>
+
+            <div class="contact-form-wrap reveal reveal-up">
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                      type="text"
+                      id="fullName"
+                      name="fullName"
+                      placeholder="Your name"
+                      autocomplete="name"
+                      required
+                    />
+                    <span class="field-error" id="fullNameError" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="emailAddress">Email Address</label>
+                    <input
+                      type="email"
+                      id="emailAddress"
+                      name="emailAddress"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      required
+                    />
+                    <span class="field-error" id="emailAddressError" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="projectType">Project Type</label>
+                    <select id="projectType" name="projectType" required>
+                      <option value="">Select a service</option>
+                      <option value="Website Development">Website Development</option>
+                      <option value="Frontend Development">Frontend Development</option>
+                      <option value="Backend Development">Backend Development</option>
+                      <option value="UI/UX Design">UI/UX Design</option>
+                      <option value="E-commerce Development">E-commerce Development</option>
+                      <option value="Custom Software Development">Custom Software Development</option>
+                      <option value="Responsive Web Design">Responsive Web Design</option>
+                      <option value="Website Maintenance & Optimization">Website Maintenance & Optimization</option>
+                    </select>
+                    <span class="field-error" id="projectTypeError" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="budget">Estimated Budget</label>
+                    <select id="budget" name="budget" required>
+                      <option value="">Select budget range</option>
+                      <option value="Under $1,000 / ₹80k">Under $1,000 / ₹80k</option>
+                      <option value="$1,000 – $3,000">$1,000 – $3,000</option>
+                      <option value="$3,000 – $7,500">$3,000 – $7,500</option>
+                      <option value="$7,500+">$7,500+</option>
+                      <option value="To be discussed">To be discussed</option>
+                    </select>
+                    <span class="field-error" id="budgetError" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="projectDetails">Project Details</label>
+                  <textarea
+                    id="projectDetails"
+                    name="projectDetails"
+                    rows="5"
+                    placeholder="Share your goals, timeline, and any references you have in mind."
+                    required
+                  ></textarea>
+                  <span class="field-error" id="projectDetailsError" role="alert"></span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-lg" id="sendMessageBtn">
+                    <span>Send Message</span>
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m22 2-7 20-4-9-9-4Z" />
+                      <path d="M22 2 11 13" />
+                    </svg>
+                  </button>
+                  <a href="mailto:hello.infinitecodesworks@gmail.com?subject=Collaboration%20Inquiry%20%E2%80%94%20Infinite%20CodesWorks" class="btn btn-secondary btn-lg">
+                    Let's Collaborate
+                  </a>
+                </div>
+
+                <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo-plaque" aria-label="Infinite CodesWorks Home">
+              <span class="logo-crop logo-crop--footer">
+                <img
+                  src="/assets/aistudio/Website_Design___Development_20261217_195343_0000_e42e510a.png"
+                  alt="Infinite CodesWorks Official Logo"
+                  class="brand-logo-img"
+                  width="2000"
+                  height="2000"
+                  loading="lazy"
+                />
+              </span>
+            </a>
+            <p class="footer-description">
+              Modern digital agency and software studio crafting clean websites, intuitive interfaces, and dependable custom software.
+            </p>
+            <p class="footer-tagline">Infinite Ideas. Limitless Possibilities.</p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Services</h3>
+            <ul class="footer-links">
+              <li><a href="#services">Website Development</a></li>
+              <li><a href="#services">Frontend &amp; Backend</a></li>
+              <li><a href="#services">UI/UX Design</a></li>
+              <li><a href="#services">E-commerce Solutions</a></li>
+              <li><a href="#services">Custom Software</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Get in Touch</h3>
+            <ul class="footer-links footer-contact">
+              <li><a href="mailto:hello.infinitecodesworks@gmail.com">hello.infinitecodesworks@gmail.com</a></li>
+              <li><a href="tel:+916352865904" class="tabular-nums">+91 63528 65904</a></li>
+              <li><span>Worldwide Remote Studio</span></li>
+            </ul>
+            <div class="footer-socials">
+              <a href="mailto:hello.infinitecodesworks@gmail.com" aria-label="Send email">Email</a>
+              <span aria-hidden="true">·</span>
+              <a href="tel:+916352865904" aria-label="Call phone number">Call</a>
+              <span aria-hidden="true">·</span>
+              <a href="#contact" aria-label="Start a project">Inquiry</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; <span id="currentYear">2026</span> Infinite CodesWorks. All rights reserved.</p>
+          <button type="button" class="back-to-top-inline" id="footerBackToTop" aria-label="Back to top">
+            <span>Back to top</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M6 11l6-6 6 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button type="button" class="floating-top-btn" id="floatingTopBtn" aria-label="Scroll back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 19V5M6 11l6-6 6 6" />
+      </svg>
+    </button>
+
+    <!-- Portfolio Project Details / Preview Modal -->
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="project-modal-backdrop" id="modalBackdrop"></div>
+      <div class="project-modal-dialog" role="document">
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="modal-body" id="modalBody">
+          <!-- Filled dynamically by js/portfolio.js -->
+        </div>
+      </div>
+    </div>
+
+    <script defer src="/js/animations.js"></script>
+    <script defer src="/js/portfolio.js"></script>
+    <script defer src="/js/script.js"></script>
+  </body>
+</html>
